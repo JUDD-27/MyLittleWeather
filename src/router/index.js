@@ -18,7 +18,7 @@ const router = createRouter({
     {
       path: '/forecast',
       name: 'forecast',
-      component: () => import('../views/forecastView.vue'),
+      component: () => import('../views/ForecastView.vue'),
     },
   ],
 })

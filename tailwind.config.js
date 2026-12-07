@@ -20,7 +20,7 @@ export default {
         'rain-night': "url('/src/assets/Images/rain-night.webp')",
 
         'snow-day': "url('/src/assets/Images/snow-day.webp')",
-        'snow-night': "url('/src/assets/Images/snow-night.png')",
+        'snow-night': "url('/src/assets/Images/snow-night.webp')",
 
         'thunder-day': "url('/src/assets/Images/thunder-day.webp')",
         'thunder-night': "url('/src/assets/Images/thunder-night.webp')",
